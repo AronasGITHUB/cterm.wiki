@@ -7,6 +7,7 @@ Welcome to the cterm wiki!
 [1.3 Screenshots](https://github.com/AronasGITHUB/cterm/wiki/1.3-Screenshots) - This page shows you screenshots and videos of cterm. Useful to preview cterm, and/or quick reference. 
 ### 2. Using cterm
 [2.1 Apply](https://github.com/AronasGITHUB/cterm/wiki/2.1-Apply) - This page shows you how to install and apply cterm. **If you want to install cterm, recommended to read to read this page.** \
+[2.2 Usage](https://github.com/AronasGITHUB/cterm/wiki/2.2-Usage) - This page shows you the usage of cterm. This includes, what it offers, and resources to learn the terminal. \
 
 
 
