@@ -4,6 +4,6 @@ Welcome to the cterm wiki!
 ### 1. Short Documentation
 [1.1 What cterm is about](https://github.com/AronasGITHUB/cterm/wiki/1.1-What-cterm-is-about) - This page explains what cterm is about. Its useful for finding information about cterm. \
 [1.2 Requirements](https://github.com/AronasGITHUB/cterm/wiki/1.2-Requirements) - This page shows you the requirements for cterm to work. Useful for a quick reference. \
-[1.3 Screenshots](https://github.com/AronasGITHUB/cterm/wiki/1.3-Screenshots) - This page shows you screenshots and videos of cterm. Useful to preview cterm, and/or quick reference. \
+[1.3 Screenshots](https://github.com/AronasGITHUB/cterm/wiki/1.3-Screenshots) - This page shows you screenshots and videos of cterm. Useful to preview cterm, and/or quick reference. 
 
 
