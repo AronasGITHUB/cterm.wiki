@@ -1,2 +1,4 @@
 Welcome to the cterm wiki!
-Find your pages to the right. 
+
+## Pages
+[1.1 What cterm is about](shdhd)
