@@ -8,6 +8,8 @@ Welcome to the cterm wiki!
 ### 2. Using cterm
 [2.1 Apply](https://github.com/AronasGITHUB/cterm/wiki/2.1-Apply) - This page shows you how to install and apply cterm. **If you want to install cterm, recommended to read to read this page.** \
 [2.2 Usage](https://github.com/AronasGITHUB/cterm/wiki/2.2-Usage) - This page shows you the usage of cterm. This includes, what it offers, and resources to learn the terminal. \
+[2.3 Customization Options](https://github.com/AronasGITHUB/cterm/wiki/2.3-Customization-Options) - This page shows you how to customise cterm, and what can you customise in cterm. 
+### 3. Extended Documentation
 
 
 
