@@ -13,5 +13,5 @@ Welcome to the cterm wiki!
 [3.1 Q&A](https://github.com/AronasGITHUB/cterm/wiki/3.1-Q&A) - This page shows you a few questions and answers, and what to do if you have yor own question. \
 [3.2 Announcements](https://github.com/AronasGITHUB/cterm/wiki/3.2-Announcements) - This is a page where you could check our announcements. It includes, exciting future updates, Holiday celebration, and more! \
 [3.3 Future Updates](https://github.com/AronasGITHUB/cterm/wiki/3.3-Future-Updates) - This is a page where you can check the latest and future updates. \
-
+[3.4 Tips and Tricks](https://github.com/AronasGITHUB/cterm/wiki/3.4-Tips-and-Tricks) - This a page where you can see our cterm's tips and tricks!
 
